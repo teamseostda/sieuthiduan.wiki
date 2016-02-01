@@ -1,0 +1,15 @@
++ Tổng kết thị trường năm 2015 cho thấy, phân khúc cao cấp đã bùng nổ tại thị trường BĐS Hà Nội và TP.HCM với lượng giao dịch cao nhất trong 5 năm qua, chiếm 32% tỉ trọng, với giá tăng từ 5-8%. Dự kiến, bước vào năm 2016, nhiều dự báo đưa ra căn hộ cao cấp sẽ là một trong 5 loại bất động sản hút nguồn tiền đầu tư. Trong đó, bất động sản vừa ở vừa kinh doanh cũng được xem là xu hướng đầu tư mới của thị trường.
+ 
++ Theo số liệu thống kê của Bộ xây dựng, tồn kho bất động sản trên cả nước còn khoảng 49.000 tỷ đồng. Lớn nhất là lượng tồn kho đất nền với gần 20.000 tỷ đồng, tiếp đến là nhà thấp tầng với hơn 13.000 tỷ đồng. Tại Hà Nội, tồn kho bất động sản còn khoảng 6.555 tỷ đồng, chủ yếu là nhà ở thấp tầng. Còn tại TP.HCM số lượng tồn kho còn gần 9.500 tỷ đồng chủ yếu là chung cư với khoảng 4.000 căn hộ.
+ 
+ban-tin-bds-ngay-28-01-2016
+ 
++ Tại Hà Nội, trong tháng 1/2016 nhiều dự án tiếp tục được mở bán với khoảng 1.600 giao dịch thành công tương đương với lượng giao dịch của quý IV/2015; tăng khoảng 3% so với cùng kỳ năm ngoái. Các căn hộ được mở bán trong giai đoạn này đều có vị trí thuận lợi, diện tích đa dạng phù hợp với nhu cầu của đa số khách hàng. Giá nhà liền kề, biệt thự ít có sự biến động.
+ 
++ Năm 2016, nhiều chuyên gia nhận định cạnh tranh trên thị trường bất động sản sẽ diễn ra gay gắt, giá nhà dự báo sẽ tăng trong biên độ 5 - 7%... Bên cạnh đó, nguồn cung nhà ở được dự báo sẽ có khoảng 60.000 - 80.000 căn hộ chủ yếu thuộc phân khúc cao cấp với khoảng 70% tổng nguồn cung. Thị trường sẽ tiếp tục đà tăng trưởng tích cực, lượng giao dịch căn hộ sẽ tăng mạnh do lượng kiều hối đổ vào bất động sản tăng.
+ 
++ Theo Hiệp hội bất động sản TP.HCM, năm 2015 thị trường bất động sản đã phát triển theo xu hướng tiếp tục phục hồi vào đầu năm và tăng trưởng mạnh vào cuối năm so với năm 2014 trên tất cả các phân khúc. Trong đó, lượng giao dịch thành công tăng mạnh, đạt hơn 26.000 giao dịch với giá chào bán tăng từ 2-15% với nguồn cung căn hộ chủ yếu ở quận 2, quận 9, quận Thủ Đức, quận Gò Vấp… Bên cạnh đó, toàn thành phố trong năm 2015 cũng đã có thêm 8,56 triệu m2 xây dựng nhà ở, bình quân đạt 17,32m2/người.
+ 
++ Mới đây, Bộ Xây dựng đã đưa ra dự thảo thông tư quy định về phân hạng và công nhận hạng chung cư để lấy ý kiến. Theo dự thảo, phân hạng chung cư sẽ được xét theo 4 nhóm tiêu chí về quy hoạch; hạ tầng; mức độ và chất lượng căn hộ; chất lượng dịch vụ quản lý nhà chung cư xếp theo thứ hạng A,B,C. Trước thông tin này, nhiều doanh nghiệp cho rằng: nếu áp dụng theo các mục quy định đánh giá nếu trên thì chung cư sẽ được xếp hạng như khách sạn đồng thời kéo theo nhiều thủ tục rườm rà, không cần thiết.
+ 
++ Theo đại diện Ngân hàng Nhà nước, một số ngân hàng từ chối cho khách hàng dùng nhà ở hình thành trong tương lai làm tài sản thế chấp là do hiểu không đúng, khách hàng hiện nay vẫn được vay mua nhà ở bình thường. Tài sản hình thành trong tương lai là tài sản của khách hàng và được quyền thế chấp. Tới đây, Ngân hàng Nhà nước sẽ có văn bản hướng dẫn và giải thích rõ ràng để các ngân hàng cũng như khách hàng hiểu rõ hơn.
