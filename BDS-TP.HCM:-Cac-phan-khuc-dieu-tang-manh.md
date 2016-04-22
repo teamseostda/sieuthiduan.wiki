@@ -4,7 +4,7 @@ Sau 1 thời kì dài bị khủng hoảng đóng băng, nhờ sự điều ch�
 Đáng lưu ý, quy mô phân khúc tăng gần gấp đôi so với năm 2014. cụ thể, năm 2015 đã bán được 26.500/50.000 căn chào bán so mang 16.955 căn đã bán được trong năm 2014.<br />
 <br />
 <ul>
-<li><span style="font-style: italic; font-weight: bold;">Dự án chung cư&nbsp;</span><a href="http://sieuthiduan.vn/du-an-goldmark-city-cd61-i464.html" style="font-style: italic; font-weight: bold;" target="_blank">**goldmark city**</a><span style="font-style: italic; font-weight: bold;">&nbsp;chào bán với ưu đã trả góp, lãi suất 0% trong 18 tháng, mời các bạn xem thêm tại đây.&nbsp;</span></li>
+<li><span style="font-style: italic; font-weight: bold;">Dự án chung cư&nbsp;</span><a href="http://sieuthiduan.vn/du-an-goldmark-city-cd61-i464.html" style="font-style: italic; font-weight: bold;" target="_blank">goldmark city</a><span style="font-style: italic; font-weight: bold;">&nbsp;chào bán với ưu đã trả góp, lãi suất 0% trong 18 tháng, mời các bạn xem thêm tại đây.&nbsp;</span></li>
 </ul>
 <br />
 Quý I-2016, giao tiếp tuy sở hữu dấu hiệu chững lại so có quý IV-2015, nhưng cũng đã bán được khoảng 9.000/57.000 căn dự kiến chào bán trong năm 2016. tới nay, đã mang khoảng 700 người nước ko kể tậu khu chung cư. phân khúc nhà ở xã hội, nhà ở tái định cư có sự tăng trưởng hơi mạnh.<br />
